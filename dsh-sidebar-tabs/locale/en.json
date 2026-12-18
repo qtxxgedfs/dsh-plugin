@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Sidebar tab navigation",
+    "description": "When right-Sidebar tabs exceed the strip width, small left/right buttons appear over the strip's edge fades to scroll hidden tabs smoothly into view and select them. The buttons take no tab width; a direction appears only while that direction can still scroll, and no buttons show without overflow."
+  }
+}

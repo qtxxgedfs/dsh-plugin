@@ -1,0 +1,4 @@
+# By the way: /btw plus the read-only tool policy for all side conversations.
+- insert:
+    - id: local-btw
+      name: '@local/dsh-btw'

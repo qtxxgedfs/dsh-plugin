@@ -1,0 +1,4 @@
+# Adds visible left/right overflow navigation to the right-Sidebar tab strip.
+- insert:
+    - id: local-sidebar-tabs
+      name: '@local/dsh-sidebar-tabs'

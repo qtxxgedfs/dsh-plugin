@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "By the way",
+    "description": "Type /btw to ask a question while the main conversation keeps running. The question, answer and read-only tool calls stay in a By the way side conversation beside the main one, never in its context. Add to main conversation on a side reply only fills the main composer as a quoted draft; it enters the main context only when you send it. Side conversations are enforced read-only: they cannot edit files or run commands."
+  }
+}
